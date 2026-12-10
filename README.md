@@ -1,5 +1,5 @@
 # Sliding mode control and applications
-***By Swasti and Ishaan***
+***By Swasti Rohliyan and Ishaan Manoj Jena***
 <br>
 ## Overview
 In this project, we model the nonlinear dynamics of a 2DOF manipulator arm and implement sliding mode control, boundary layer SMC, and super twisting SMC in MATLAB. This is accompanied by a 2D kinematic rendering of the arm with different implementations comparing their trajectory-tracking performance.
